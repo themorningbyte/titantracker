@@ -1,50 +1,69 @@
 Privacy Policy
+Effective Date: January 6, 2026
+App Name: TitanTracker
 
-Effective Date: 2026-01-06
+Welcome to TitanTracker (“we”, “us”, or “the App”). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and related services.
 
-This application (“App”) uses artificial intelligence to provide structured, AI-generated responses and features. By using the App, you agree to the collection and use of information as described in this policy.
+1. Information We Collect
 
-Information We Collect
+Account Information
+We collect information you provide when creating an account, including your email address and authentication data via Firebase Authentication.
 
-Account Information: When you create an account, we collect your email address and authentication information through Firebase Authentication.
+User Content
+We collect the structured inputs and information you submit while using the App, including data entered into forms and tools.
 
-User Content: We collect the information you submit while using the App, including text inputs and structured data entered into the App.
+Subscription Information
+Subscription purchase and status details are processed through the Google Play Billing system and RevenueCat. We do not collect or store your payment card details.
 
-Subscription Information: Subscription status and purchase receipts are processed through the Google Play Store. We do not store your full payment details.
+2. How We Use Your Information
 
-How We Use Information
+We use the information we collect to:
 
-To provide and improve App functionality
+Authenticate and manage user accounts
 
-To process subscriptions and manage access to premium features
+Provide access to premium app features
 
-To generate AI-powered responses
+Process and validate subscription purchases
 
-To maintain security and prevent abuse
+Respond to your structured requests and generate results
 
-AI Processing
-User inputs may be sent to third-party AI services to generate responses. AI-generated content may be inaccurate and should not be relied upon as professional advice.
+Improve and optimize the App’s functionality
 
-Data Sharing
-We share data only with service providers necessary to operate the App, including:
+3. AI Processing and Third-Party Services
+
+Some user content may be sent to external artificial intelligence services for processing and generating responses. The App uses third-party AI services to provide AI-generated outputs. AI-generated content may be inaccurate, incomplete, or out of date and should not be relied upon as professional advice.
+
+We may use service providers, including:
 
 Firebase (authentication, hosting, database)
 
-Google Play Billing (subscriptions)
+Google Play Billing (subscription management)
 
-AI service providers used to generate responses
+RevenueCat (subscription verification)
 
-Data Retention
-User data is retained only as long as necessary to provide the App’s services or as required by law.
+AI service providers used to generate output
 
-Account Deletion
-Users may request account deletion by contacting us at: [YOUR SUPPORT EMAIL]
+4. Data Sharing and Disclosure
 
-Children’s Privacy
-This App is not intended for children under 13.
+We do not sell or rent your personal information to third parties. We may share information with:
 
-Changes
-We may update this Privacy Policy from time to time. Continued use of the App indicates acceptance of the updated policy.
+Service providers who perform services on our behalf
 
-Contact
-If you have questions, contact us at: tyhickk@gmail.com
+Legal authorities if required by law or to protect the rights, property, or safety of others
+
+5. Data Retention
+
+We retain your personal and user content only as long as necessary to provide the App’s services or comply with legal obligations. If you want your account deleted, contact us at the support email below.
+
+6. Children’s Privacy
+
+This App is not intended for use by children under the age of 13. We do not knowingly collect personal information from children under 13.
+
+7. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Continued use of the App after changes indicates your acceptance of the updated policy.
+
+8. Contact Us
+
+If you have questions about this Privacy Policy or wish to request deletion of your account, contact us at:
+tyhickk@gmail.com
